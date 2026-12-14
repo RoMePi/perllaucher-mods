@@ -67,8 +67,8 @@
       "size": 1128900
     },
     {
-      "name": "bobby-5.2.4+mc1.21.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/bobby-5.2.4.mc1.21.jar",
+      "name": "bobby-5.2.4.1.21.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/bobby-5.2.4.1.21.jar",
       "sha1": "dfa517fdb6e3fd2893f5d40f2c06cf01fb2a5db1",
       "size": 863192
     },
@@ -121,12 +121,6 @@
       "size": 32665240
     },
     {
-      "name": "cloth-config-15.0.140-fabric-1.21.1 (1).jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/cloth-config-15.0.140-fabric-1.21.1.(1).jar",
-      "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
-      "size": 1157166
-    },
-    {
       "name": "cloth-config-15.0.140-fabric-1.21.1.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/cloth-config-15.0.140-fabric-1.21.1.jar",
       "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
@@ -163,12 +157,6 @@
       "size": 1085472
     },
     {
-      "name": "emotecraft-for-MC1.21.1-2.4.10-neoforge.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/emotecraft-for-MC1.21.1-2.4.10-neoforge.jar",
-      "sha1": "cc41510b4b7f4a0e3243c74271bb52deccca8a0e",
-      "size": 861734
-    },
-    {
       "name": "entityculling-fabric-1.10.2-mc1.21.1.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/entityculling-fabric-1.10.2-mc1.21.1.jar",
       "sha1": "7d78734241d291d2abea47ffacb4ea377cf83982",
@@ -199,34 +187,10 @@
       "size": 114621
     },
     {
-      "name": "fabric-api-0.116.11+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-0.116.11.1.21.1.jar",
-      "sha1": "65f4e8b9dcbad6697b2fb32fa0bb937ec5efcd84",
-      "size": 2426356
-    },
-    {
       "name": "fabric-api-0.116.12+1.21.1.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-0.116.12.1.21.1.jar",
       "sha1": "90cd4212da24365fae24c0090234b053094b218b",
       "size": 2427037
-    },
-    {
-      "name": "fabric-api-0.116.8-1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-0.116.8-1.21.1.jar",
-      "sha1": "7bb69655470af3afa456bb2b6e984c87fdfacf47",
-      "size": 2425441
-    },
-    {
-      "name": "fabric-api-0.116.9+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-0.116.9.1.21.1.jar",
-      "sha1": "e41cb63b923a6064021c5a30afa4e844b82ca6e9",
-      "size": 2425600
-    },
-    {
-      "name": "fabric-installer-1.0.3 (1).jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-installer-1.0.3.(1).jar",
-      "sha1": "dd1dbed21b72ecbe140644de742a06dcaa71580f",
-      "size": 204454
     },
     {
       "name": "fabric-language-kotlin-1.13.13-kotlin.2.4.10.jar",
@@ -259,8 +223,8 @@
       "size": 65412
     },
     {
-      "name": "fallingleaves-1.17.1+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fallingleaves-1.17.1.1.21.1.jar",
+      "name": "fallingleaves-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fallingleaves-1.21.1.jar",
       "sha1": "5210b4cb359a95c53580b1399f98e51ab0967cc5",
       "size": 170056
     },
@@ -289,8 +253,8 @@
       "size": 1647903
     },
     {
-      "name": "gamingbarns-morphs-v1.12-data (1).jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/gamingbarns-morphs-v1.12-data.(1).jar",
+      "name": "gamingbarns-morphs-v1.12-data.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/gamingbarns-morphs-v1.12-data.jar",
       "sha1": "52f11f03e1075119161d53de3ded2ef0c90184ad",
       "size": 751498
     },
@@ -307,20 +271,14 @@
       "size": 342770
     },
     {
-      "name": "ImmediatelyFast-Fabric-1.6.6-1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/ImmediatelyFast-Fabric-1.6.6-1.21.1.jar",
-      "sha1": "8929468087041b6b07b65aa8e31407f5c9e43b79",
-      "size": 228315
-    },
-    {
       "name": "immersive_aircraft-1.4.1-1.21.1-fabric.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/immersive_aircraft-1.4.1-1.21.1-fabric.jar",
       "sha1": "90604170955a950874deecf73eacb2a2504a2e88",
       "size": 2426124
     },
     {
-      "name": "iris-fabric-1.8.8-mc1.21.1 (1).jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/iris-fabric-1.8.8-mc1.21.1.(1).jar",
+      "name": "iris-fabric-1.8.8-mc1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/iris-fabric-1.8.8-mc1.21.1.jar",
       "sha1": "4e0df4011503b4b36ba69877ea7247c1a47fea00",
       "size": 2690177
     },
@@ -349,8 +307,8 @@
       "size": 2003954
     },
     {
-      "name": "language-reload-1.7.5+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/language-reload-1.7.5.1.21.1.jar",
+      "name": "language-reload-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/language-reload-1.21.1.jar",
       "sha1": "f9283248a90e766f217b99c5a5342c807fea3ba5",
       "size": 74984
     },
@@ -403,8 +361,8 @@
       "size": 188035
     },
     {
-      "name": "minecraft-cursor-fabric-3.11.2+1.21.1-patch.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/minecraft-cursor-fabric-3.11.2.1.21.1-patch.1.jar",
+      "name": "minecraft-cursor-fabric-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/minecraft-cursor-fabric-1.21.1.jar",
       "sha1": "029307f5602c0a527aa34c8ab87068513b8dd20e",
       "size": 290596
     },
@@ -433,14 +391,14 @@
       "size": 35210130
     },
     {
-      "name": "noemotecraft-fabric-2.5.2+mc1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/noemotecraft-fabric-2.5.2.mc1.21.1.jar",
+      "name": "noemotecraft-fabric-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/noemotecraft-fabric-1.21.1.jar",
       "sha1": "0a2c9cc6384245e70c16979a89a94e2dd9fd3694",
       "size": 850118
     },
     {
-      "name": "notebook-4.1.1+1.21-1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/notebook-4.1.1.1.21-1.21.1.jar",
+      "name": "notebook-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/notebook-1.21.1.jar",
       "sha1": "de5854f051c94b2249cd3e338eef5835b3c75b6b",
       "size": 55999
     },
@@ -455,12 +413,6 @@
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/Patchouli-1.21.1-93-FABRIC.jar",
       "sha1": "693eb5235ccbcef67569bd62d6c5dd34c4d73459",
       "size": 861256
-    },
-    {
-      "name": "plasmovoice-fabric-1.21-2.1.5.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/plasmovoice-fabric-1.21-2.1.5.jar",
-      "sha1": "fe51c6f4d9f2d94377c9633f5e5db725257d06d7",
-      "size": 12185459
     },
     {
       "name": "plasmovoice-fabric-1.21.1-2.1.9.jar",
@@ -505,20 +457,14 @@
       "size": 64552
     },
     {
-      "name": "sodium-fabric-0.6.13-mc1.21.1 (1).jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/sodium-fabric-0.6.13-mc1.21.1.(1).jar",
-      "sha1": "928a2598178c3a58b0638bab842f467d2e49251a",
-      "size": 1297761
-    },
-    {
       "name": "sodium-fabric-0.6.13-mc1.21.1.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/sodium-fabric-0.6.13-mc1.21.1.jar",
       "sha1": "928a2598178c3a58b0638bab842f467d2e49251a",
       "size": 1297761
     },
     {
-      "name": "spyglass_astronomy-1.0.13-mc1.21+.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/spyglass_astronomy-1.0.13-mc1.21..jar",
+      "name": "spyglass_astronomy-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/spyglass_astronomy-1.21.1.jar",
       "sha1": "7b95897976680ddf88732e7561cadb628ec1157c",
       "size": 278798
     },
@@ -529,8 +475,8 @@
       "size": 13145453
     },
     {
-      "name": "ubesdelight-fabric-1.21.1-0.4.3-3.0.0+refab.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/ubesdelight-fabric-1.21.1-0.4.3-3.0.0.refab.jar",
+      "name": "ubesdelight-fabric-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/ubesdelight-fabric-1.21.1.jar",
       "sha1": "d3cca8fb589156496c1811b93425f74b9842b3d4",
       "size": 1148209
     },
@@ -539,12 +485,6 @@
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/vanillin-fabric-1.21.1-1.1.3.jar",
       "sha1": "af4f8fd13c90d14e8355ce1e38844320ad62f036",
       "size": 872000
-    },
-    {
-      "name": "voicechat-fabric-1.21.1-2.6.22.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/voicechat-fabric-1.21.1-2.6.22.jar",
-      "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
-      "size": 5369475
     },
     {
       "name": "voicechat-fabric-1.21.1-2.6.7.jar",
@@ -559,16 +499,10 @@
       "size": 36316
     },
     {
-      "name": "wakes-0.4.1+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/wakes-0.4.1.1.21.1.jar",
+      "name": "wakes-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/wakes-1.21.1.jar",
       "sha1": "c4f4d09a4b9362bcc952f370ce8c8b44d662dc42",
       "size": 268435
-    },
-    {
-      "name": "warfare_wings-1.1.1-1.21.1-fabric.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/warfare_wings-1.1.1-1.21.1-fabric.jar",
-      "sha1": "597dc2c70da883d4a828cd111b1a18b35f45c292",
-      "size": 29527768
     },
     {
       "name": "warfare_wings-1.1.3-1.21.1-fabric.jar",
