@@ -73,12 +73,6 @@
       "size": 863192
     },
     {
-      "name": "c2me-fabric-mc1.21.1-0.3.0alpha.0.320.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/c2me-fabric-mc1.21.1-0.3.0alpha.0.320.jar",
-      "sha1": "fe53bfdccad85f039de2d1d04f0791caf91e12c8",
-      "size": 4667083
-    },
-    {
       "name": "Camerapture-1.10.12-mc1.21.1-fabric.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/Camerapture-1.10.12-mc1.21.1-fabric.jar",
       "sha1": "d56dd4e60c04b6cb6487eeeb6d1c154bf610f708",
