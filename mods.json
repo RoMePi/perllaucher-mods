@@ -187,8 +187,8 @@
       "size": 114621
     },
     {
-      "name": "fabric-api-0.116.12+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-0.116.12.1.21.1.jar",
+      "name": "fabric-api-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-1.21.1.jar",
       "sha1": "90cd4212da24365fae24c0090234b053094b218b",
       "size": 2427037
     },
