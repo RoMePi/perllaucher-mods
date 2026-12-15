@@ -511,18 +511,6 @@
       "size": 7386601
     },
     {
-      "name": "XaerosWorldMap_1.39.9_Fabric_1.21.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/XaerosWorldMap_1.39.9_Fabric_1.21.jar",
-      "sha1": "2d23d1604f7e03dd82a140cc8ee2b6881ab48b48",
-      "size": 969206
-    },
-    {
-      "name": "xaeroworldmap-fabric-1.21.1-1.46.0.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/xaeroworldmap-fabric-1.21.1-1.46.0.jar",
-      "sha1": "532942aff4536c46cd66d0b8fea2964740562319",
-      "size": 1451734
-    },
-    {
       "name": "zipline-1.2.1-1.21.1-bc25.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/zipline-1.2.1-1.21.1-bc25.jar",
       "sha1": "7d43cc80fbe424349dcad95e2a4c386814190022",
