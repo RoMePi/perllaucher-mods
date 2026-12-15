@@ -409,6 +409,12 @@
       "size": 861256
     },
     {
+      "name": "PerlBadgeMod-1.0.0.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/PerlBadgeMod-1.0.0.jar",
+      "sha1": "4c20f1209eccb2d82a05a6afefccf8779143d2bf",
+      "size": 518603
+    },
+    {
       "name": "plasmovoice-fabric-1.21.1-2.1.9.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/plasmovoice-fabric-1.21.1-2.1.9.jar",
       "sha1": "22e5741e70c6f91928d1c50fad9a60715749064d",
