@@ -133,6 +133,12 @@
       "size": 51871
     },
     {
+      "name": "doomsday_decoration-fabric-1.21.1-1.2.3.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/doomsday_decoration-fabric-1.21.1-1.2.3.jar",
+      "sha1": "5c5b9e35c101a06a9e46425d5f69c72574509fcc",
+      "size": 6559621
+    },
+    {
       "name": "easy_npc-fabric-1.21.1-7.8.0.jar",
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/easy_npc-fabric-1.21.1-7.8.0.jar",
       "sha1": "07ee358a950a5e6dc8172af7edc35441a4baa321",
@@ -341,6 +347,12 @@
       "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/mcw-furniture-3.4.1-mc1.21.1fabric.jar",
       "sha1": "4c914a4d3bb84103b34346e60c6aa981be8dfa23",
       "size": 2087232
+    },
+    {
+      "name": "mcw-roads-1.0.1-mc1.21.1fabric.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/mcw-roads-1.0.1-mc1.21.1fabric.jar",
+      "sha1": "dfa75261fb5d5bbc6b51ab1705d2351b1815998e",
+      "size": 712186
     },
     {
       "name": "mcw-trapdoors-1.1.5-mc1.21.1fabric.jar",
