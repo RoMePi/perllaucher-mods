@@ -115,8 +115,8 @@
       "size": 861734
     },
     {
-      "name": "fabric-api-0.116.11+1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-0.116.11.1.21.1.jar",
+      "name": "fabric-api-1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/fabric-api-1.21.1.jar",
       "sha1": "65f4e8b9dcbad6697b2fb32fa0bb937ec5efcd84",
       "size": 2426356
     },
@@ -163,8 +163,8 @@
       "size": 123450
     },
     {
-      "name": "figura-0.1.6+1.21.1-fabric-mc.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/figura-0.1.6.1.21.1-fabric-mc.jar",
+      "name": "figura-1.21.1-fabric-mc.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/figura-1.21.1-fabric-mc.jar",
       "sha1": "7b0a9addd1d29781b5c38ab440583488705dc643",
       "size": 2568372
     },
@@ -205,8 +205,8 @@
       "size": 161045
     },
     {
-      "name": "lithium-fabric-0.15.4+mc1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/lithium-fabric-0.15.4.mc1.21.1.jar",
+      "name": "lithium-fabric-mc1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/lithium-fabric-mc1.21.1.jar",
       "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
       "size": 797454
     },
@@ -253,8 +253,8 @@
       "size": 35210130
     },
     {
-      "name": "noemotecraft-fabric-2.5.2+mc1.21.1.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/noemotecraft-fabric-2.5.2.mc1.21.1.jar",
+      "name": "noemotecraft-fabric-mc1.21.1.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/noemotecraft-fabric-mc1.21.1.jar",
       "sha1": "0a2c9cc6384245e70c16979a89a94e2dd9fd3694",
       "size": 850118
     },
@@ -307,8 +307,8 @@
       "size": 63226
     },
     {
-      "name": "ubesdelight-fabric-1.21.1-0.4.3-3.0.0+refab.jar",
-      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/ubesdelight-fabric-1.21.1-0.4.3-3.0.0.refab.jar",
+      "name": "ubesdelight-fabric-1.21.1-0.4.3-3.0.0refab.jar",
+      "downloadURL": "https://github.com/RoMePi/perllaucher-mods/releases/download/perl-launcher-mods/ubesdelight-fabric-1.21.1-0.4.3-3.0.0refab.jar",
       "sha1": "d3cca8fb589156496c1811b93425f74b9842b3d4",
       "size": 1148209
     },
